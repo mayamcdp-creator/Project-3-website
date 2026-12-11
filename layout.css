@@ -216,7 +216,10 @@
 		max-width: 100%;
 	}
 
-	.container-full-small { /* spans edge to edge */ 
+	.offset-lg-2 {
+    margin-left: 0%;
+}
+	.container-full-sm { /* spans edge to edge */ 
 	width: 100%; 
 }
 

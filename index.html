@@ -26,7 +26,7 @@
 
 		<header>			
 		<!-- NAVIGATION BANNER-->	
-			<div  style="background-color: #112046;" class="container-full"> <!-- CONTAINER -->
+			<div class="container-full navy-background"> <!-- CONTAINER -->
 			
 				<div class="row row-justify-center"> <!-- ROW -->
 
@@ -49,16 +49,17 @@
 					<div class="row row-justify-between row-align-center"> <!-- ROW -->
 
 						<!-- LOGO -->
-						<div class="col col-lg-4"> <!-- COLUMN 1 -->
+						<div class="col col-lg-4 col-sm-10"> <!-- COLUMN 1 -->
 
-						<a href="index.html" style="text-decoration: none;">
-						<h3 style="color: #FFFFFF">Prairie Child Welfare Consortium</h3>
-						</a>
+							<a href="index.html" style="text-decoration: none;">
+							<h3 style="color: #FFFFFF">Prairie Child Welfare Consortium</h3>
+							</a>
 
 						</div> <!-- COLUMN 1 ENDS-->
 
 						<!-- MENU -->
-						<div class="col col-lg-4"> <!-- COLUMN 2 -->
+						<div class="col col-lg-4 u-sm-none"> <!-- COLUMN 2 -->
+
 							<ul class="nav-menu">
 								<li> <a href="index.html"> Home </a> </li>
 								<li> <a href="conference.html"> Conference </a> </li>
@@ -67,6 +68,22 @@
 							</ul>
 		
 						</div> <!-- COLUMN 2 ENDS -->
+
+						<!-- MOBILE ONLY -->
+						<div class="u-lg-none">
+							<div class="col col-sm-2">
+							<div class="hamburger"> <!-- HAMBURGER MENU -->
+
+								<svg 
+									width="100%" height="auto" viewBox="0 0 32 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<rect width="32" height="2" fill="#FFFFFF"/>
+									<rect width="32" height="2" transform="translate(0 8)" fill="#FFFFFF"/>
+									<rect width="32" height="2" transform="translate(0 16)" fill="#FFFFFF"/>
+								</svg>
+
+							</div> 
+
+						</div> <!-- MOBILE ENDS -->
 
 					</div> <!-- ROW ENDS -->
 
@@ -78,28 +95,27 @@
 
 
 		<!-- HERO SECTION -->
-		<section class="sec-1">
+		<section class="hero-home-sec u-p-relative">
 			
 			<div class="container"> <!-- CONTAINER -->
 
 				<div class="row row-align-center"> <!-- ROW -->
 
-					<div class="col col-lg-10"> <!-- COLUMN 1 -->
+					<div class="col col-lg-10 col-sm-10"> <!-- COLUMN 1 -->
 
 						<p class="eyebrow">BUILDING CAPACITY & CARE IN CHILD WELFARE SERVICES</p>
 						
-						<h1>Lorem ipsum dolor sit amet, consectetur<br>adipiscing elit, sed do eiusmod tempor<br>incididunt ut labore et dolore magna.</h1>
+						<h1 class="mobile-no-break">Lorem ipsum dolor sit amet, consectetur<br>adipiscing elit, sed do eiusmod tempor<br>incididunt ut labore et dolore magna.</h1>
 						
 					</div> <!-- COLUMN 1 ENDS-->
 
-					<div class="col col-lg-12">  <!-- COLUMN 2 -->
+					<div class="col col-lg-12 col-sm-12">  <!-- COLUMN 2 -->
 
 						<!-- HERO IMAGE -->
 						<div class="hero-img-wrap">
-							<img src="images/hero_image_home.jpg" class="hero-img">
+							<img src="images/hero_image_home.jpg" class="hero-img" alt="3 children holdiing hands outside facing away">
 						</div>
 
-						
 					</div>  <!-- COLUMN 2 ENDS -->
 
 				</div> <!-- ROW ENDS -->
@@ -110,6 +126,7 @@
 
 		</section> <!-- HERO SECTION ENDS -->
 
+
 		<!-- CONFERENCE SECTION -->
 		<section class="sec-1 u-p-relative">
 
@@ -117,7 +134,7 @@
 
 				<div class="row row-align-center row-gap-40"> <!-- ROW -->
 					
-					<div class="col col-lg-10"> <!-- COLUMN 1 -->
+					<div class="col col-lg-10 col-sm-10"> <!-- COLUMN 1 -->
 
 						<p class="eyebrow">CONFERENCE 2026</p>
 
@@ -130,18 +147,20 @@
 
 						<p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</p>
 
-						<a class="button button-1" href="conference.html">LEARN MORE</a>
+						<a class="button button-1 u-sm-none" href="conference.html">LEARN MORE</a>
 
-						<a class="button button-2" href="conference.html">REGISTER NOW</a>
+						<a class="button button-2 u-sm-none" href="conference.html">REGISTER NOW</a>
 
 					</div> <!-- COLUMN 1 ENDS-->
 
-					<div class="card-wrap col col-lg-12"> <!-- WRAPPER -->
+
+					<!-- PHOTO CARD WRAPPER -->
+					<div class="card-wrap col col-lg-12 u-sm-none">
 
 						 <!-- IMAGE 1 -->
 
 							<div class="card-img-wrap"> 
-								<img class="card-img" src="images/conference_image.jpg">
+								<img class="card-img" src="images/conference_image.jpg" alt="indoor recitical hall stage">
 							</div>
 
 						
@@ -149,33 +168,55 @@
 						<!-- IMAGE 2 -->
 
 							<div class="card-img-wrap"> 
-								<img class="card-img" src="images/conference_image.jpg">
+								<img class="card-img" src="images/conference_image.jpg" alt="indoor recitical hall stage">
 							</div>
 
 						
 						 <!-- IMAGE 3 -->
 
 							<div class="card-img-wrap"> 
-								<img class="card-img" src="images/conference_image.jpg">
+								<img class="card-img" src="images/conference_image.jpg" alt="indoor recitical hall stage">
 							</div>
 
-					</div> <!-- WRAP ENDS -->
+					</div> <!-- PHOTO CARD WRAPPER ENDS -->
 
 				</div> <!-- ROW ENDS -->
 
 			</div> <!-- CONTAINER ENDS-->
 
+			<!-- MOBILE ONLY -->
+			<div class="container-full u-lg-none">
+						
+				<div class="card-img-wrap"> 
+					<img class="card-img" src="images/conference_image.jpg" alt="indoor recitical hall stage">
+				</div>
+
+			</div>
+
+			<!-- MOBILE BUTTONS -->
+			<div class="col col-sm-12 u-lg-none" style="padding-top: 24px;">
+				
+				<div class="u-items-center">
+				<a class="button button-1" href="conference.html">LEARN MORE</a>
+
+				<a class="button button-2" href="conference.html">REGISTER NOW</a>
+				</div>
+
+			</div> <!-- MOBILE ENDS -->
+
 			<img src="images/background_vector_2.svg" class="background-graphic-2">
 
-		</section>
+		</section> <!-- CONFERENCE SECTION ENDS -->
 
-		<section class="sec-2 u-p-relative">
+
+		<!-- ABOUT US SECTION -->
+		<section class="sec-2 u-p-relative"> 
 			
 			<div class="container"> <!-- CONTAINER -->
 
 				<div class="row row-align-center"> <!-- ROW -->
 
-					<div class="col col-lg-10 offset-lg-2"> <!-- COLUMN 1 -->
+					<div class="col col-lg-10 offset-lg-2 col-sm-12"> <!-- COLUMN 1 -->
 
 						<p class="eyebrow">ABOUT US</p>
 
@@ -185,7 +226,9 @@
 
 						<p>The PCWC is a unique tri-provincial and northern, multi-sector and  cross-cultural child welfare network in Canada. Partners include the  prairie based social work programs, provincial ministries, and community agencies. Our goal is to build capacity, at the different levels of all systems that support children, families, and communities in the Prairie Provinces, while ensuring respect for needs for engagement of First  Nations and Métis Communities in the delivery of child welfare services. The PCWC works to influence, advocate, and change education, training,  research, policy and practice/service delivery through collaboration,  innovation and partnering.</p>
 
+						<div class="u-center-sm">
 						<a class="button button-1" href="conference.html">LEARN MORE</a>
+						</div>
 
 					</div> <!-- COLUMN 1 ENDS-->
 					
@@ -193,9 +236,10 @@
 
 			</div> <!-- CONTAINER ENDS-->
 
-			<img src="images/background_vector_3.svg" class="background-graphic-3">
+			<img src="images/background_vector_3.svg" class="background-graphic-3 u-sm-none">
 
-		</section>
+		</section> <!-- ABOUT US SECTION ENDS -->
+
 
 		<!-- RESOURCE SECTION -->
 		<section class="sec-3 yellow-pattern-background">
@@ -204,14 +248,12 @@
 
 				<div class="row row-justify-center"> <!-- ROW -->
 
-					<div class="col col-lg-8"> <!-- COLUMN 1 -->
+					<div class="col col-lg-8 col-sm-10"> <!-- COLUMN 1 -->
 
 						<p class="eyebrow u-text-navy u-text-center">RESOURCE LIBRARY</p>
 
-						
 						<h2 class="u-text-center">Lorem ipsum dolor sit amet, consectetur</h2>
 						
-
 						<p class="u-text-center">Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.</p>
 
 						<div class="u-text-center">
@@ -224,16 +266,17 @@
 
 			</div> <!-- CONTAINER ENDS-->
 
-		</section>
+		</section> <!-- RESOURCE SECTION ENDS -->
+
 
 		<!-- MAIL LIST SECTION -->
-		<section class="sec-2 orange-background">
+		<section class="sec-2 orange-background u-p-relative">
 			
 			<div class="container"> <!-- CONTAINER -->
 
 				<div class="row"> <!-- ROW -->
 
-					<div class="col col-lg-6"> <!-- COLUMN 1 -->
+					<div class="col col-lg-6 col-sm-6"> <!-- COLUMN 1 -->
 
 						<p class="eyebrow">JOIN OUR MAILING LIST</p>
 
@@ -243,7 +286,7 @@
 
 					</div> <!-- COLUMN 1 ENDS-->
 
-					<div class="col col-lg-6"> <!-- COLUMN 2-->
+					<div class="col col-lg-6 col-sm-6"> <!-- COLUMN 2-->
 
 						<div class="email-signup">
 
@@ -264,7 +307,17 @@
 
 			</div> <!-- CONTAINER ENDS-->
 
-		</section>
+			<!-- SCROLL-TO-TOP BUTTON -->
+			<button type="button" class="back-to-top" aria-label="Back to top">
+				<svg 
+					viewBox="0 0 24 24" width="50%" height="50%" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+					<line x1="12" y1="19" x2="12" y2="5"/>
+					<polyline points="5 12 12 5 19 12"/>
+				</svg>
+			</button>
+
+		</section> <!-- MAIL LIST SECTION ENDS -->
+
 
 		<!-- FOOTER -->
 		<footer class="ocean-background">
@@ -296,5 +349,8 @@
 		</footer>
 
 	</div><!-- CLOSE PAGE WRAPPER -->
+
+	<script src="script.js"></script>
+	
 </body>
 </html>
